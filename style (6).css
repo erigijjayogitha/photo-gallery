@@ -1,0 +1,85 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+    background: LavenderBlush;
+    background-image:url("/ice cream shop website /image.jpg/ice cream.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+
+header {
+   background: MediumVioletRed;
+    color: white;
+    padding: 25px 10px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#home {
+    background: LightPink;
+    padding: 45px 15px;
+}
+
+#home h2 {
+    font-size: 40px;
+}
+
+section {
+    padding: 35px 10px;
+}
+
+h2, h3 {
+    box-shadow:deepskyblue;
+}
+
+img {
+    width: 400px;
+    border-radius:15px;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    background:white;
+    width: 20%;
+    min-width: 180px;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 30px 10px deepskyblue;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+footer {
+    background: MediumVioletRed;
+    color: white;
+    padding: 30px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 85%;
+    }
+}
+
